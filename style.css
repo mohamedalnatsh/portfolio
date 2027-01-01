@@ -1031,13 +1031,21 @@ a {
 /* === [MODALS] END === */
 
 /* === [FORMAL_DETAILS] START === */
-/* Featured project: keep the action a normal-width button, not a full banner strip */
+/* Project actions: the Preview button spans the card's full width and stays centred,
+   including on the featured card, which used to be capped to a small button */
+.project-actions {
+  justify-content: stretch;
+}
+.project-action {
+  flex: 1 1 auto;
+  width: 100%;
+}
 .project-card-featured .project-actions {
-  justify-content: flex-start;
+  justify-content: stretch;
 }
 .project-card-featured .project-action {
-  flex: 0 0 auto;
-  min-width: 150px;
+  flex: 1 1 auto;
+  min-width: 0;
 }
 
 /* Small screens: stack the hero buttons full width so they read as one control set */
@@ -1073,3 +1081,4 @@ a {
 /* Footer styling and language toggle controls */
 /* (Footer and utility styles included above) */
 /* === [FOOTER_AND_UTILITIES] END === */
+
