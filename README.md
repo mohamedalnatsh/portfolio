@@ -8,10 +8,10 @@
 
 ## Professional Profile
 
-A driven 16-year-old software engineer operating at the intersection of academic excellence and real-world delivery. Mohammed balances a **95.4% GPA in the Scientific Academic Stream** with the execution of live deployments, multilingual website systems, automation tooling, and agency-grade client work.
+A driven software engineering student working at the intersection of academic excellence and real delivery. Mohammed holds a **94.3% average in grade 11 of the scientific stream** and ships live deployments, multilingual website systems, automation tooling, and independent projects.
 
 - Developed and maintained **multi-page frontend systems** with responsive design, semantic markup, and polished UI/UX outcomes.
-- Built practical automation scripts and secure tooling for production, including service bots, network auditing, and client-facing dashboards.
+- Built practical automation scripts and secure tooling for production, including service bots, network auditing, and admin dashboards.
 - Delivered volunteer technical diagnostics and network optimization for **600+ user workstations** under tight operational constraints.
 - Coordinated technical infrastructure and deployment support for public health campaigns in collaboration with global organizations like **UNICEF**.
 
@@ -86,6 +86,6 @@ This repository is engineered as a live portfolio and agency showcase with a cle
 
 ## Why This Portfolio
 
-This repository is a **production-ready developer portfolio** that demonstrates Mohammed’s ability to design, build, and maintain real client-facing systems. It is intentionally structured to communicate technical mastery, operational reliability, and the maturity of a developer already operating at a professional level.
+This repository is a **production-ready developer portfolio** that demonstrates Mohammed’s ability to design, build, and maintain real systems. It is intentionally structured to communicate technical mastery, operational reliability, and the maturity of a developer already operating at a professional level.
 
 For collaboration, project inquiries, or agency engagements, contact: **mohamed.alnatsh@gmail.com**.
