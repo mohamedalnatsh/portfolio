@@ -1,96 +1,72 @@
-# محمد عبد النبي (النتشة) | الموقع الشخصي
+[English](./README.md)
 
-<div dir="ltr">
+# محمد عبد النبي (النتشة) — الموقع التعريفي الشخصي (`portfolio`)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Live Demo](https://img.shields.io/badge/Live%20Demo-2F855A?style=flat-square&logo=githubpages&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-Bilingual%20EN%2FAR-E34F26?logo=html5&logoColor=fff)
+![CSS3](https://img.shields.io/badge/CSS3-Responsive%20RTL%2FLTR-1572B6?logo=css3&logoColor=fff)
+![Vanilla JS](https://img.shields.io/badge/JavaScript-Zero%20Frameworks-F7DF1E?logo=javascript&logoColor=000)
+![Cloudflare Worker](https://img.shields.io/badge/Contact-Cloudflare%20Worker-F38020?logo=cloudflare&logoColor=fff)
 
-</div>
+**رابط الموقع المباشر:** [https://mohamedalnatsh.github.io/portfolio/](https://mohamedalnatsh.github.io/portfolio/)
 
-🌐 [English](README.md)
-
-كود موقعي الشخصي: موقع ثابت من أربع صفحات، بتبديل بين العربية والإنجليزية ونموذج تواصل يعمل بلا سيرفر.
-
-✉️ [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com) · 🌐 [الموقع الحيّ](https://mohamedalnatsh.github.io/portfolio/)
-
-**[افتح النسخة الحية](https://mohamedalnatsh.github.io/portfolio/)**
+الموقع التعريفي الشخصي للمطور **محمد س. ر. عبد النبي (النتشة)**، وهو مطوّر برمجيات وواجهات أمامية عصامي وطالب توجيهي (الثاني عشر، الفرع العلمي، دفعة 2027) في غزة، فلسطين. أُنشئ الموقع ليكون مرجعاً مباشراً **لأصحاب العمل الحر** و**لجان المنح الدراسية** و**المراجعين التقنيين** للاطلاع على أعماله المنشورة ومهاراته ومسيرته التطوعية وسيرته الذاتية.
 
 ---
 
-## نظرة عامة
+## خريطة الصفحات والتبديل ثنائي اللغة
 
-أربع صفحات ثابتة، بلا إطار عمل وبلا خطوة بناء. يعرض الموقع من أنا، والأعمال التي أنجزتها، وطريقة للتواصل. الملف `script.js` يحمل قاموس الترجمة كاملاً ومنطق تبديل اللغة ونموذج التواصل وقائمة رموز الدول والسلوكيات الصغيرة، و`contact-worker.js` هو Cloudflare Worker يستقبل رسائل النموذج ويرسلها بالبريد، فلا يظهر بريد أو مفتاح API داخل الصفحة.
+- **التبديل بين العربية والإنجليزية (`AR / EN`):** يعكس زر اللغة في الشريط العلوي نصوص الواجهة بالكامل واتجاه الصفحة تلقائياً بين `rtl` و`ltr`.
+- **`index.html`:** الصفحة الرئيسية وتضم النبذة الشخصية، الخلفية الدراسية (توجيهي علمي بمعدل `94.3%` في الحادي عشر)، المهارات التقنية، الخبرات التطوعية، وزر **تحميل السيرة الذاتية**.
+- **`projects.html`:** صفحة عرض المشاريع مقسّمة إلى أقسام واضحة مع بطاقة بارزة لمنصة **سواعد** في الصدارة.
+- **`contact.html`:** صفحة التواصل المرتبطة بنقطة نهاية خارجية تعمل عبر Cloudflare Worker.
+- **`404.html`:** صفحة خطأ مخصصة للروابط غير الموجودة على GitHub Pages.
 
-## المميزات
+---
 
-- **واجهة بلغتين**: قاموس واحد عبر `data-i18n` في `script.js` بالعربية والإنجليزية، مع تذكّر الاختيار في `localStorage` تحت المفتاح `lang` ودعم اتجاه RTL للعربية.
-- **نموذج تواصل بلا سيرفر**: يرسل JSON إلى Cloudflare Worker (`contact-worker.js`) يتحقق من البيانات ويضبط CORS ويرسل الرسالة، دون كشف حساب بريد في الصفحة.
-- **رموز اتصال الدول**: قائمة دول قابلة للبحث مع رمز الاتصال المناسب في نموذج التواصل.
-- **تحقق في المتصفح** مع رسائل خطأ في المكان، وتهريب (escape) لمدخلات المستخدم قبل العرض.
-- **تفاصيل إنتاجية صغيرة**: تمييز الرابط النشط، تحديث سنة الحقوق تلقائياً، صفحة 404 خاصة، و`robots.txt` و`sitemap.xml` وأيقونة موقع.
+## صفحة المشاريع وتحميل السيرة الذاتية
 
-## التقنيات المستخدمة
+- **بطاقة سواعد البارزة والأقسام:** تفتتح صفحة `projects.html` ببطاقة مميزة لمشروع **سواعد** (منصة المواد الدراسية لطلبة التوجيهي في فلسطين)، تليها بطاقات المشاريع موزعة حسب الفئة مع لقطات شاشة وملخص التقنيات.
+- **زر المعاينة بعرض البطاقة:** يحمل كل مشروع زر **معاينة (`Preview`)** ممتداً على كامل عرض البطاقة مع أيقونة العين وعنوان متوسط بصفته الإجراء الرئيسي للانتقال إلى العرض الحي أو المستودع.
+- **تحميل السيرة الذاتية:** يقدّم زر **تحميل السيرة الذاتية (`Download CV`)** ملف `Mohamed_Abdalnabi_CV.pdf` مباشرة من الموقع.
 
-| المجال | التقنيات |
-| :--- | :--- |
-| البنية | HTML5 |
-| التنسيق | CSS3 |
-| المنطق | JavaScript (ES6+) |
-| الأيقونات | Font Awesome 6.5.2 عبر CDN |
-| الخلفية | Cloudflare Workers لنموذج التواصل |
-| الاستضافة | GitHub Pages |
+---
 
-## التشغيل والإعداد
+## نموذج التواصل وملف Cloudflare Worker
 
-لا خطوة بناء ولا مكتبات. استنسخ المستودع:
+نظراً لأن استضافة GitHub Pages تخدم الملفات الثابتة فقط، يرسل نموذج صفحة `contact.html` الطلبات إلى خدمة **Cloudflare Worker** منشورة بشكل منفصل خارج الموقع الثابت. يحتوي ملف `contact-worker.js` داخل المستودع على شيفرة الـ Worker التي تعمل على خوادم Cloudflare، وتتحقق من الطلبات وتضبط ترويسات `CORS` وتمرّر الرسائل دون كشف أي مفاتيح خاصة في شيفرة المتصفح.
 
-```bash
-git clone https://github.com/mohamedalnatsh/portfolio.git
-cd portfolio
-```
+---
 
-افتح `index.html` مباشرة، أو شغّل سيرفراً محلياً:
+## التشغيل محلياً
+
+شغّل المجلد عبر خادم HTTP محلي:
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-ثم افتح <http://localhost:8000>.
+ثم افتح [http://localhost:8000/](http://localhost:8000/) في المتصفح. تعمل جميع الصفحات الثابتة وتبديل اللغة وروابط المعاينة وتحميل السيرة الذاتية محلياً؛ بينما يتطلب إرسال نموذج `contact.html` اتصالاً بالإنترنت للوصول إلى نقطة نهاية Cloudflare Worker المنشورة.
 
-الموقع يعمل دون الـWorker؛ نموذج التواصل وحده يحتاج نقطة نهاية منشورة:
+---
 
-1. أنشئ Cloudflare Worker والصق فيه `contact-worker.js`.
-2. اضبط المستلم وبيانات مزوّد البريد في متغيّرات بيئة الـWorker.
-3. وجّه نقطة النهاية في `script.js` إلى رابط الـWorker.
-
-## ملاحظات
-
-الصور في `public/images/` هي مصغّرات المشاريع المستخدمة في صفحة الأعمال.
-
-## هيكل المشروع
+## خريطة الملفات
 
 ```text
-portfolio/
-├── index.html          # الرئيسية: تعريف ومهارات وأعمال مختارة
-├── projects.html       # قائمة المشاريع
-├── contact.html        # نموذج التواصل
-├── 404.html
-├── script.js           # قاموس الترجمة وتبديل اللغة ومنطق النموذج
-├── contact-worker.js   # Cloudflare Worker لاستقبال رسائل النموذج
-├── style.css
-├── public/images/      # مصغّرات المشاريع
-├── favicon.svg
-├── robots.txt
-└── sitemap.xml
+.
+├── index.html                  # الصفحة الرئيسية، النبذة، المهارات، وزر تحميل السيرة الذاتية
+├── projects.html               # بطاقة سواعد المميزة وبطاقات المشاريع المقسمة
+├── contact.html                # نموذج التواصل المتصل بـ Cloudflare Worker الخارجي
+├── 404.html                    # صفحة 404 المخصصة على GitHub Pages
+├── style.css                   # تنسيقات LTR/RTL المتجاوبة وزر المعاينة بعرض البطاقة
+├── script.js                   # منطق تبديل اللغة واتجاه الصفحة وتفاعلات الواجهة
+├── Mohamed_Abdalnabi_CV.pdf    # ملف السيرة الذاتية بصيغة PDF
+├── contact-worker.js           # شيفرة Cloudflare Worker الخاصة بنموذج التواصل (تُنشر خارجياً)
+├── sitemap.xml                 # خريطة الموقع لمحركات البحث
+├── robots.txt                  # تعليمات الزحف والفهرسة
+├── favicon.svg                 # أيقونة التبويب المتجهة
+├── apple-touch-icon.png        # أيقونة الشاشة الرئيسية لأجهزة Apple
+├── icon-32.png                 # أيقونة 32×32
+├── icon-64.png                 # أيقونة 64×64
+├── icon-128.png                # أيقونة 128×128
+└── icon-512.png                # أيقونة 512×512
 ```
-
-## المؤلف
-
-**محمد عبد النبي (النتشة)**، مطوّر واجهات أمامية وبرمجيات.
-
-- GitHub: [@mohamedalnatsh](https://github.com/mohamedalnatsh)
-- الموقع الشخصي: [mohamedalnatsh.github.io/portfolio](https://mohamedalnatsh.github.io/portfolio/)
-- البريد: [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com)
-
-## الترخيص
-
-المستودع لا يحتوي على ملف ترخيص. راجع المؤلف قبل إعادة استخدام الكود.
