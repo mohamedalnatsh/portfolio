@@ -1,4 +1,4 @@
-# robots.txt — Mohammed AL-Natsha Portfolio
+# robots.txt — Mohamed S. R. Abdalnabi (AL-Natsha) Portfolio
 # Allows all major search engine crawlers to index the portfolio
 
 User-agent: *
@@ -6,4 +6,4 @@ Allow: /
 Disallow: 
 
 # Sitemap location
-Sitemap: https://moamedalnatsh.github.io/profile/sitemap.xml
+Sitemap: https://mohamedalnatsh.github.io/portfolio/sitemap.xml

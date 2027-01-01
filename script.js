@@ -1,6 +1,6 @@
 /* === [SCRIPT_HEADER] START === */
 /**
- * Mohammed AL-Natsha — Portfolio Main Frontend Script
+ * Mohamed S. R. Abdalnabi (AL-Natsha) — Portfolio Main Frontend Script
  * Unified logic for Language Toggle, Country Codes, and Form Submission
  */
 /* === [SCRIPT_HEADER] END === */
@@ -17,10 +17,10 @@ const translations = {
 
     // Home
     hero_eyebrow: "Portfolio",
-    hero_title: "Mohammed AL-Natsha",
+    hero_title: "Mohamed S. R. Abdalnabi (AL-Natsha)",
     hero_role: "Software & Front-End Developer",
     hero_bio:
-      "<strong>Software & Front-End Developer</strong> with a strong background in Eleventh grade, science track (95.4% GPA). Developed <strong>15+ deployed GitHub projects</strong> encompassing responsive web architectures, automated secure bots, and network security scripts. Experienced in technical system optimization, and cross-functional team coordination to deliver production-ready software.",
+      "<strong>Software & Front-End Developer</strong> and Tawjihi student (12th grade, scientific stream, graduating 2027) with a 94.3% grade-11 average. I build and maintain <strong>Sawaed</strong>, a free study-materials platform for Palestinian Tawjihi students, and have shipped <strong>15+ deployed projects</strong> across responsive web apps, secure bots, and network security scripts, alongside technical system optimization and cross-functional team coordination.",
     hero_cta_projects: "View My Projects",
     hero_cta_contact: "Get in Touch",
 
@@ -48,6 +48,12 @@ const translations = {
     tech_docker: "Docker",
     tech_automation: "Task Automation",
     tech_apis: "API Integration",
+    tech_react: "React",
+    tech_vite: "Vite",
+    tech_typescript: "TypeScript", // [TYPESCRIPT_PENDING_CONFIRMATION] remove if not confirmed
+    tech_firebase: "Firebase & Firestore",
+    tech_pwa: "PWA",
+    tech_cloudflare: "Cloudflare Workers",
 
     // Projects Page
     projects_title: "Selected Projects",
@@ -65,6 +71,20 @@ const translations = {
     section_bots_title: "Bots",
     section_bots_desc:
       "Automation for everyday operations through intelligent bots that support communication, tracking, and workflow management.",
+
+    // Featured project + 2026 projects
+    section_featured_title: "Featured Project",
+    section_featured_desc:
+      "What I build and run today: a free study-materials home for Palestinian Tawjihi students.",
+    proj_sawaed_title: "Sawaed — Tawjihi Study Materials Platform",
+    proj_sawaed_desc:
+      "A free study-materials platform for Palestinian Tawjihi students that I develop and administer: a React + Vite PWA on Cloudflare Pages, Firebase Auth and Firestore, a Cloudflare Worker backend, client-side search over a ~4,757-file index, and a multi-role admin panel the content team works from every day.",
+    proj_mafia_title: "Mafia_Game",
+    proj_mafia_desc:
+      "A medieval-themed Mafia game in plain JavaScript with no game master: circular seating, 3D card flips, automatic session restore after a refresh, and a persistent scoreboard.",
+    proj_quiz_title: "Arabic Foundation Quiz",
+    proj_quiz_desc:
+      "An Arabic grammar (i'rab) quiz page for the eight lessons of the foundation course: 103 questions, a practice section, shuffled mixed questions, answers revealed on click, and a saved progress counter.",
 
     // Project Details
     proj_ua_title: "LB-LINK Security Auditor",
@@ -130,7 +150,7 @@ const translations = {
     btn_sending: "Sending…",
 
     // Footer
-    footer_tag: "© {year} Mohammed AL-Natsha | Built with love ❤️",
+    footer_tag: "© {year} Mohamed S. R. Abdalnabi (AL-Natsha) · Built with care",
 
     // 404
     error_404_title: "404",
@@ -151,10 +171,10 @@ const translations = {
 
     // Home
     hero_eyebrow: "معرض الأعمال",
-    hero_title: "محمد النتشة",
+    hero_title: "محمد ص. ر. عبد النبي (النتشة)",
     hero_role: "مطور برمجيات وواجهات أمامية",
     hero_bio:
-      "<strong>مطور برمجيات وواجهات أمامية</strong> بخلفية قوية في الصف الحادي عشر المسار العلمي (معدل 95.4%). قمت بتطوير <strong>أكثر من 15 مشروعاً منشورة على GitHub</strong>  تشمل معمارية الويب المستجيبة، وبوتات الأتمتة الآمنة، وسكربتات أمن الشبكات. خبير في تحسين الأنظمة التقنية وتنسيق الفرق لتقديم برمجيات جاهزة للإنتاج.",
+      "<strong>مطور برمجيات وواجهات أمامية</strong> وطالب توجيهي (الصف الثاني عشر، الفرع العلمي، متوقع التخرج 2027) بمعدل 94.3% في الصف الحادي عشر. أطوّر وأدير <strong>سواعد</strong>، منصة مجانية للمواد الدراسية لطلبة التوجيهي في فلسطين، وأنجزت <strong>أكثر من 15 مشروعاً منشوراً</strong> تشمل تطبيقات ويب مستجيبة وبوتات آمنة وسكربتات أمن شبكات، إلى جانب تحسين الأنظمة التقنية وتنسيق الفرق لتقديم برمجيات جاهزة للإنتاج.",
     hero_cta_projects: "عرض مشاريعي",
     hero_cta_contact: "تواصل معي",
 
@@ -182,6 +202,12 @@ const translations = {
     tech_docker: "Docker",
     tech_automation: "Task Automation",
     tech_apis: "API Integration",
+    tech_react: "React",
+    tech_vite: "Vite",
+    tech_typescript: "TypeScript", // [TYPESCRIPT_PENDING_CONFIRMATION] remove if not confirmed
+    tech_firebase: "Firebase & Firestore",
+    tech_pwa: "PWA",
+    tech_cloudflare: "Cloudflare Workers",
 
     // Projects Page
     projects_title: "مشاريع مختارة",
@@ -199,6 +225,20 @@ const translations = {
     section_bots_title: "البوتات",
     section_bots_desc:
       "أتمتة العمليات اليومية من خلال بوتات ذكية تدعم التواصل والتتبع وإدارة سير العمل.",
+
+    // المشروع الأبرز ومشاريع 2026
+    section_featured_title: "المشروع الأبرز",
+    section_featured_desc:
+      "ما أبنيه وأديره اليوم: بيت مجاني للمواد الدراسية لطلبة التوجيهي في فلسطين.",
+    proj_sawaed_title: "سواعد — منصة مواد دراسية للتوجيهي",
+    proj_sawaed_desc:
+      "منصة مجانية للمواد الدراسية لطلبة التوجيهي في فلسطين، أطوّرها وأديرها: تطبيق React + Vite بتقنية PWA على Cloudflare Pages، مع Firebase Auth وFirestore، وخادم Cloudflare Worker، وبحث فوري داخل المتصفح على فهرس يضم نحو 4,757 ملفاً، ولوحة إدارة متعددة الصلاحيات يعمل عليها فريق المحتوى.",
+    proj_mafia_title: "مافيا الفرسان (Mafia_Game)",
+    proj_mafia_desc:
+      "لعبة مافيا بطابع العصور الوسطى بجافاسكربت خالص وبدون مدير لعبة: ترتيب دائري للاعبين، وقلب بطاقات ثلاثية الأبعاد، واستعادة تلقائية للجلسة بعد تحديث الصفحة، ولوحة نتائج محفوظة.",
+    proj_quiz_title: "اختبار الإعراب — دورة التأسيس",
+    proj_quiz_desc:
+      "صفحة اختبار إعراب على الحصص الثماني في دورة التأسيس: 103 أسئلة، وقسم للتدريب، وأسئلة مختلطة عشوائية، وإجابة تظهر بالضغط، وعدّاد تقدّم محفوظ.",
 
     // Project Details
     proj_ua_title: "LB-LINK Security Auditor",
@@ -275,7 +315,7 @@ const translations = {
     modal_error_btn: "إعادة المحاولة",
 
     // Footer
-    footer_tag: "© {year} محمد النتشة | بُني بكل حب ❤️",
+    footer_tag: "© {year} محمد ص. ر. عبد النبي (النتشة) · بُني بعناية",
 
     // 404
     error_404_title: "404",
@@ -459,7 +499,9 @@ function initCountrySelect() {
   countryDialCodes.forEach((c) => {
     const option = document.createElement("option");
     option.value = c.dial;
-    option.textContent = `${c.flag} ${c.dial}`;
+    // Flags are emoji glyphs that render as tofu boxes on devices without a flag font.
+    // LRM keeps "+970" reading as +970 inside the RTL layout
+    option.textContent = "\u200E" + c.dial;
     if (c.code === "PS") option.selected = true;
     select.appendChild(option);
   });
