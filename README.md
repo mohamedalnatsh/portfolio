@@ -1,91 +1,92 @@
-# Mohammed AL-Natsha | Software & Front-End Developer
+# Mohamed Abdalnabi (AL-Natsha) | Portfolio
 
-**Mohammed AL-Natsha** is an active production engineer and founder of **OptiCore**, delivering modern web architecture, automation systems, and secure deployment pipelines with a professional portfolio that serves as his live digital resume.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Live Demo](https://img.shields.io/badge/Live%20Demo-2F855A?style=flat-square&logo=githubpages&logoColor=white)
 
-[✉️ Email](mailto:mohamed.alnatsh@gmail.com) · [🌐 Profile](https://mohamedalnatsh.github.io/portfolio/) · [🔗 LinkedIn](https://www.linkedin.com/in/mohamed-alnatsh)
+🌐 [العربية](README.ar.md)
 
----
+The source of my personal portfolio: a static multi-page site with a built-in English/Arabic switch and a serverless contact form.
 
-## Professional Profile
+✉️ [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com) · 🌐 [Live site](https://mohamedalnatsh.github.io/portfolio/)
 
-A driven software engineering student working at the intersection of academic excellence and real delivery. Mohammed holds a **94.3% average in grade 11 of the scientific stream** and ships live deployments, multilingual website systems, automation tooling, and independent projects.
-
-- Developed and maintained **multi-page frontend systems** with responsive design, semantic markup, and polished UI/UX outcomes.
-- Built practical automation scripts and secure tooling for production, including service bots, network auditing, and admin dashboards.
-- Delivered volunteer technical diagnostics and network optimization for **600+ user workstations** under tight operational constraints.
-- Coordinated technical infrastructure and deployment support for public health campaigns in collaboration with global organizations like **UNICEF**.
-
-> A real-world portfolio project built as a live digital destination, not a generic starter theme.
+**[Open the live demo](https://mohamedalnatsh.github.io/portfolio/)**
 
 ---
 
-## Core Technical Ecosystem
+## Overview
 
-### Front-End Architecture
-- Semantic **HTML5** structure
-- Advanced **CSS3** with responsive Flexbox and grid systems
-- **Vanilla JavaScript** for client-driven behavior and UI state
-- **Bootstrap**-style reusable UI patterns
-- Performance-focused responsive refactoring and accessible interactive design
+Four static pages, no framework and no build step. The site presents who I am, the projects I have shipped and a way to get in touch. `script.js` carries the whole English/Arabic dictionary plus the language toggle, the contact form logic, the country dial-code list and the small UI behaviours, and `contact-worker.js` is the Cloudflare Worker that receives contact submissions and sends the email, so no mail address or API key sits in the page.
 
-### Automation & Systems
-- **Python programming** for tooling, telemetry, and network utilities
-- **Node.js** for automation and service orchestration
-- RESTful API integration and serverless pipeline support
-- **Docker** container workflows for reliable deployment and execution
+## Features
 
-### Tools & Workflow
-- **Git / GitHub** version control and release management
-- AI-powered productivity and advanced **prompt engineering** for rapid iteration
-- **Cloudflare Workers** for backend edge routing and secure contact submission
+- **Bilingual UI**, a single `data-i18n` dictionary in `script.js`, English and Arabic, with the choice remembered in `localStorage` under `lang` and RTL handling for Arabic.
+- **Serverless contact form**, the form posts JSON to a Cloudflare Worker (`contact-worker.js`) that validates the payload, applies CORS and sends the message; the page never exposes a mail account.
+- **Country dial codes**, a searchable country list with the matching dial code for the contact form.
+- **Client-side validation** with inline error messages, plus an HTML-escaped render of user input.
+- **Small production details**, active nav highlighting, auto-updating copyright year, custom 404 page, `robots.txt`, `sitemap.xml` and a favicon.
 
----
+## Tech Stack
 
-## Featured Portfolio Architecture
+| Area | Stack |
+| :--- | :--- |
+| Markup | HTML5 |
+| Styling | CSS3 |
+| Logic | Vanilla JavaScript (ES6+) |
+| Icons | Font Awesome 6.5.2 via CDN |
+| Backend | Cloudflare Workers (contact form) |
+| Hosting | GitHub Pages |
 
-This repository is engineered as a live portfolio and agency showcase with a clean, vanilla architecture:
+## Getting Started
 
-- **Static HTML/CSS/JS foundation** with no framework lock-in, optimized for fast rendering and stable responsiveness.
-- **Fixed Navbar layout freeze**: the header is intentionally forced to `direction: ltr` so the brand remains on the left and navigation remains on the right across English and Arabic toggles.
-- **Native client-side i18n engine**: `script.js` contains the translation data and language toggle logic that switches content seamlessly between English and Arabic without a page reload.
-- **Secure contact pipeline**: the contact form is wired to a serverless backend using a dedicated **Cloudflare Worker** to handle submissions safely and avoid client-side mail exposure.
+No build step and no dependencies. Clone the repository:
 
-### Live Systems Highlighted in the Portfolio
+```bash
+git clone https://github.com/mohamedalnatsh/portfolio.git
+cd portfolio
+```
 
-- **`سحب` (Sahab) Power Telemetry Program** — A custom Python utility for real-time electrical stability monitoring and environment profiling using plug-and-play USB hardware identifiers.
-- **CRUDS Product Management Utility** — A polished client-side Vanilla JS state engine with local-storage persistence, real-time filtering, and automatic total-cost evaluation.
-- **Eye Hospital Support Bot** — A Dockerized Node.js automation ecosystem designed for 24/7 medical support, SOP availability, and operational reporting.
-- **Uncle Ashraf: Router Auditor Script** — A Python-based network mapping and security-audit utility targeting embedded router firmware and perimeter defense validation.
+Open `index.html` directly in a browser, or serve the folder locally:
 
----
+```bash
+python -m http.server 8000
+```
 
-## Portfolio Projects & Systems
+Then visit <http://localhost:8000>.
 
-### Key live projects presented in this work
-- **Eye Hospital Bot** — appointment automation and patient record tracking.
-- **Fortnite Update Bot** — status monitoring and instant update notifications.
-- **LB-LINK Security Auditor** — router firmware auditing and botnet remediation.
-- **OptiCore Agency Landing** — multilingual agency site with serverless lead capture and digital brand presence.
-- **E-commerce Store** — responsive retail experience with modern web patterns.
-- **Minimalist Portfolio** — simple, professional personal branding.
-- **CarCo** — automotive site interface with brand-driven layout.
-- **Islamic Center** — calm, readable content site for community outreach.
-- **Project Masao** — multi-section polished web presentation.
-- **Form Template** — reusable styled validation-ready contact form.
-- **Cafe Page** — a visually refined coffee-shop landing page.
+The site works without the Worker; only the contact form needs one deployed:
 
----
+1. Create a Cloudflare Worker and paste `contact-worker.js`.
+2. Set the recipient and provider credentials in the Worker's environment variables.
+3. Point the form's endpoint in `script.js` at your Worker URL.
 
-## Certifications & Academic Foundation
+## Notes
 
-- **Front-End Development Diploma** — practical training in modern web development workflows.
-- **Career Readiness Track** — professional preparation for real client delivery and agile project execution.
-- Certifications from the **Engineers Syndicate** and **Qattan Cultural Center** reinforcing formal technical credibility.
+The images under `public/images/` are project thumbnails used by the projects page.
 
----
+## Project Structure
 
-## Why This Portfolio
+```text
+portfolio/
+├── index.html          # home: intro, about, skills, featured work
+├── projects.html       # project list
+├── contact.html        # contact form
+├── 404.html
+├── script.js           # i18n dictionary, language toggle, form logic, UI helpers
+├── contact-worker.js   # Cloudflare Worker that receives form submissions
+├── style.css
+├── public/images/      # project thumbnails
+├── favicon.svg
+├── robots.txt
+└── sitemap.xml
+```
 
-This repository is a **production-ready developer portfolio** that demonstrates Mohammed’s ability to design, build, and maintain real systems. It is intentionally structured to communicate technical mastery, operational reliability, and the maturity of a developer already operating at a professional level.
+## Author
 
-For collaboration, project inquiries, or agency engagements, contact: **mohamed.alnatsh@gmail.com**.
+**Mohamed Abdalnabi (AL-Natsha)**, front-end and software developer.
+
+- GitHub: [@mohamedalnatsh](https://github.com/mohamedalnatsh)
+- Portfolio: [mohamedalnatsh.github.io/portfolio](https://mohamedalnatsh.github.io/portfolio/)
+- Email: [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com)
+
+## License
+
+No license file is included in this repository. Ask the author before reusing the code.
