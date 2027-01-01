@@ -1,92 +1,72 @@
-# Mohamed Abdalnabi (AL-Natsha) | Portfolio
+[العربية](./README.ar.md)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Font Awesome](https://img.shields.io/badge/Font%20Awesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white) ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white) ![Live Demo](https://img.shields.io/badge/Live%20Demo-2F855A?style=flat-square&logo=githubpages&logoColor=white)
+# Mohamed S. R. Abdalnabi (AL-Natsha) — Personal Portfolio (`portfolio`)
 
-🌐 [العربية](README.ar.md)
+![HTML5](https://img.shields.io/badge/HTML5-Bilingual%20EN%2FAR-E34F26?logo=html5&logoColor=fff)
+![CSS3](https://img.shields.io/badge/CSS3-Responsive%20RTL%2FLTR-1572B6?logo=css3&logoColor=fff)
+![Vanilla JS](https://img.shields.io/badge/JavaScript-Zero%20Frameworks-F7DF1E?logo=javascript&logoColor=000)
+![Cloudflare Worker](https://img.shields.io/badge/Contact-Cloudflare%20Worker-F38020?logo=cloudflare&logoColor=fff)
 
-The source of my personal portfolio: a static multi-page site with a built-in English/Arabic switch and a serverless contact form.
+**Live Site:** [https://mohamedalnatsh.github.io/portfolio/](https://mohamedalnatsh.github.io/portfolio/)
 
-✉️ [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com) · 🌐 [Live site](https://mohamedalnatsh.github.io/portfolio/)
-
-**[Open the live demo](https://mohamedalnatsh.github.io/portfolio/)**
+The personal portfolio of **Mohamed S. R. Abdalnabi (AL-Natsha)**—a self-taught software and front-end developer and Tawjihi (12th grade, scientific stream, graduating 2027) student in Gaza, Palestine. The site is designed for **freelance clients**, **technical reviewers**, and **scholarship selection committees** to inspect his deployed web applications, automation bots, academic standing (`94.3%` Grade 11 average), and CV in one place.
 
 ---
 
-## Overview
+## Page Map & Bilingual Behaviour
 
-Four static pages, no framework and no build step. The site presents who I am, the projects I have shipped and a way to get in touch. `script.js` carries the whole English/Arabic dictionary plus the language toggle, the contact form logic, the country dial-code list and the small UI behaviours, and `contact-worker.js` is the Cloudflare Worker that receives contact submissions and sends the email, so no mail address or API key sits in the page.
+- **EN / AR Direction Toggle:** An interface toggle in the navigation switches copy between English and Arabic and flips page direction between `ltr` and `rtl`.
+- **`index.html`:** Main profile overview, academic background (Tawjihi scientific stream), technical skills, volunteering summary, project highlights, and a **Download CV** action.
+- **`projects.html`:** Full project showcase organized into sections with a featured **Sawaed** card at the top.
+- **`contact.html`:** Inquiry form connected to a separate Cloudflare Worker endpoint.
+- **`404.html`:** Custom static fallback page for unmatched routes on GitHub Pages.
 
-## Features
+---
 
-- **Bilingual UI**, a single `data-i18n` dictionary in `script.js`, English and Arabic, with the choice remembered in `localStorage` under `lang` and RTL handling for Arabic.
-- **Serverless contact form**, the form posts JSON to a Cloudflare Worker (`contact-worker.js`) that validates the payload, applies CORS and sends the message; the page never exposes a mail account.
-- **Country dial codes**, a searchable country list with the matching dial code for the contact form.
-- **Client-side validation** with inline error messages, plus an HTML-escaped render of user input.
-- **Small production details**, active nav highlighting, auto-updating copyright year, custom 404 page, `robots.txt`, `sitemap.xml` and a favicon.
+## Projects Page & CV Download
 
-## Tech Stack
+- **Featured Sawaed Card & Sectioned Grid:** `projects.html` leads with a featured card for **Sawaed** (his Palestinian Tawjihi study-materials PWA) followed by sectioned project cards with screenshots and stack summaries.
+- **Full-Width Preview CTA:** Every project card's primary call to action is a full-width **Preview** button featuring an eye icon and a centered label, linking directly to the live demo or repository.
+- **CV Download:** The **Download CV** button serves `Mohamed_Abdalnabi_CV.pdf` directly from the static site.
 
-| Area | Stack |
-| :--- | :--- |
-| Markup | HTML5 |
-| Styling | CSS3 |
-| Logic | Vanilla JavaScript (ES6+) |
-| Icons | Font Awesome 6.5.2 via CDN |
-| Backend | Cloudflare Workers (contact form) |
-| Hosting | GitHub Pages |
+---
 
-## Getting Started
+## Contact Form & Cloudflare Worker (`contact-worker.js`)
 
-No build step and no dependencies. Clone the repository:
+Because GitHub Pages serves static assets only, `contact.html` posts form submissions to a separately deployed **Cloudflare Worker** endpoint outside the static site. `contact-worker.js` contains the Worker source stored in this repository: it runs at Cloudflare's edge, handles CORS headers and request validation, and forwards/processes contact messages without exposing any private tokens or mail credentials in client-side JavaScript.
 
-```bash
-git clone https://github.com/mohamedalnatsh/portfolio.git
-cd portfolio
-```
+---
 
-Open `index.html` directly in a browser, or serve the folder locally:
+## Running Locally
+
+Serve the repository over a local HTTP server:
 
 ```bash
-python -m http.server 8000
+python3 -m http.server 8000
 ```
 
-Then visit <http://localhost:8000>.
+Then open [http://localhost:8000/](http://localhost:8000/) in your browser. All static pages, the EN/AR switch, project previews, and the CV download work offline/locally; submitting `contact.html` requires network access to the deployed Cloudflare Worker endpoint.
 
-The site works without the Worker; only the contact form needs one deployed:
+---
 
-1. Create a Cloudflare Worker and paste `contact-worker.js`.
-2. Set the recipient and provider credentials in the Worker's environment variables.
-3. Point the form's endpoint in `script.js` at your Worker URL.
-
-## Notes
-
-The images under `public/images/` are project thumbnails used by the projects page.
-
-## Project Structure
+## File Map
 
 ```text
-portfolio/
-├── index.html          # home: intro, about, skills, featured work
-├── projects.html       # project list
-├── contact.html        # contact form
-├── 404.html
-├── script.js           # i18n dictionary, language toggle, form logic, UI helpers
-├── contact-worker.js   # Cloudflare Worker that receives form submissions
-├── style.css
-├── public/images/      # project thumbnails
-├── favicon.svg
-├── robots.txt
-└── sitemap.xml
+.
+├── index.html                  # Home overview, profile, skills, and Download CV button
+├── projects.html               # Featured Sawaed card and sectioned project cards
+├── contact.html                # Contact form wired to the external Cloudflare Worker endpoint
+├── 404.html                    # Custom GitHub Pages 404 fallback page
+├── style.css                   # Responsive LTR/RTL stylesheet and full-width card Preview button styles
+├── script.js                   # Bilingual EN/AR toggle, direction switching, and UI interactions
+├── Mohamed_Abdalnabi_CV.pdf    # Downloadable CV PDF
+├── contact-worker.js           # Cloudflare Worker script for handling contact form requests (deployed externally)
+├── sitemap.xml                 # XML sitemap for search engines
+├── robots.txt                  # Crawler directives
+├── favicon.svg                 # Vector browser favicon
+├── apple-touch-icon.png        # iOS / iPadOS home-screen icon
+├── icon-32.png                 # 32x32 icon
+├── icon-64.png                 # 64x64 icon
+├── icon-128.png                # 128x128 icon
+└── icon-512.png                # 512x512 icon
 ```
-
-## Author
-
-**Mohamed Abdalnabi (AL-Natsha)**, front-end and software developer.
-
-- GitHub: [@mohamedalnatsh](https://github.com/mohamedalnatsh)
-- Portfolio: [mohamedalnatsh.github.io/portfolio](https://mohamedalnatsh.github.io/portfolio/)
-- Email: [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com)
-
-## License
-
-No license file is included in this repository. Ask the author before reusing the code.
