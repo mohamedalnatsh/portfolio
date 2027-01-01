@@ -4,16 +4,16 @@
     <!-- === [META_TAGS_AND_SITEMAPS] START === -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Projects — Mohammed AL-Natsha</title>
-    <meta name="description" content="Explore Mohammed AL-Natsha's portfolio of 15+ deployed projects: security auditing tools, responsive web interfaces, Dockerized automation bots, and professional web architecture systems.">
+    <title>Projects — Mohamed S. R. Abdalnabi (AL-Natsha)</title>
+    <meta name="description" content="Projects by Mohamed S. R. Abdalnabi (AL-Natsha): Sawaed, a free study-materials platform for Palestinian Tawjihi students, plus security auditing tools, responsive web interfaces, and automation bots.">
     <meta name="keywords" content="projects, portfolio, web development, security tools, automation bots, responsive design">
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <link rel="canonical" href="https://moamedalnatsh.github.io/profile/projects.html">
-    <meta property="og:title" content="Portfolio Projects — Mohammed AL-Natsha">
+    <link rel="canonical" href="https://mohamedalnatsh.github.io/portfolio/projects.html">
+    <meta property="og:title" content="Portfolio Projects — Mohamed S. R. Abdalnabi (AL-Natsha)">
     <meta property="og:description" content="Security tools, web interfaces, and automation bots — a snapshot of what I've been building and shipping.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://moamedalnatsh.github.io/profile/projects.html">
-    <meta property="og:image" content="https://moamedalnatsh.github.io/profile/public/images/projects-showcase.webp">
+    <meta property="og:url" content="https://mohamedalnatsh.github.io/portfolio/projects.html">
+    <meta property="og:image" content="https://mohamedalnatsh.github.io/portfolio/public/images/sawaed.webp">
     <!-- === SEO & FAVICON ASSETS START === -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="theme-color" content="#0b1020">
@@ -46,13 +46,13 @@
           <path d="M9,19 L13,12 L16,16 L19,12 L23,19" stroke="url(#cyber-gradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           <path d="M10,22 L22,22" stroke="url(#cyber-gradient)" stroke-width="2" stroke-linecap="round"/>
         </svg>
-        <span data-i18n="hero_title">Mohammed AL-Natsha</span>
+        <span data-i18n="hero_title">Mohamed S. R. Abdalnabi (AL-Natsha)</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="index.html" data-i18n="nav_home">Home</a>
         <a href="projects.html" data-i18n="nav_projects">Projects</a>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <a href="public/Mohamed_S_R_LASTEST_FOR_WORK_References.pdf" download="Mohamed_AL-Natsha_CV.pdf" class="nav-cv-btn" data-i18n="download_cv">Download CV</a>
+        <a href="public/Mohamed_S_R_Abdalnabi_AL-Natsha_CV.pdf" download="Mohamed_S_R_Abdalnabi_AL-Natsha_CV.pdf" class="nav-cv-btn" data-i18n="download_cv">Download CV</a>
         <button
           type="button"
           id="langToggle"
@@ -76,6 +76,54 @@
           Security tools, web interfaces, and automation bots — a snapshot of
           what I've been building and shipping.
         </p>
+      </section>
+
+      <!-- Featured Project -->
+      <section class="projects-section" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <h2 id="featured-title" data-i18n="section_featured_title">
+            Featured Project
+          </h2>
+          <p class="section-desc" data-i18n="section_featured_desc">
+            What I build and run today: a free study-materials home for
+            Palestinian Tawjihi students.
+          </p>
+        </div>
+        <div class="featured-grid">
+          <article class="project-card project-card-featured">
+            <div class="project-media">
+              <img
+                class="project-img"
+                src="public/images/sawaed.webp"
+                alt="Sawaed — Tawjihi study materials platform"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 data-i18n="proj_sawaed_title">
+                Sawaed — Tawjihi Study Materials Platform
+              </h3>
+              <p data-i18n="proj_sawaed_desc">
+                A free study-materials platform for Palestinian Tawjihi
+                students that I develop and administer: a React + Vite PWA on
+                Cloudflare Pages, Firebase Auth and Firestore, a Cloudflare
+                Worker backend, client-side search over a ~4,757-file index, and
+                a multi-role admin panel the content team works from every day.
+              </p>
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-action project-action-live"
+                href="https://sawaidalkhayri.pages.dev"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-eye"></i
+                ><span data-i18n="action_preview">Preview</span>
+              </a>
+            </div>
+          </article>
+        </div>
       </section>
 
       <!-- Bots -->
@@ -107,7 +155,7 @@
             <div class="project-actions">
               <a
                 class="project-action project-action-github"
-                href="https://github.com/mohamedalnatsh/Eyes-Bot-Local"
+                href="https://github.com/mohamedalnatsh/Eyes_Hospital_Bot_Local"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -168,6 +216,83 @@
           </p>
         </div>
         <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                class="project-img"
+                src="public/images/mafia-game.webp"
+                alt="Mafia_Game"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 data-i18n="proj_mafia_title">Mafia_Game</h3>
+              <p data-i18n="proj_mafia_desc">
+                A medieval-themed Mafia game in plain JavaScript with no game
+                master: circular seating, 3D card flips, automatic session
+                restore after a refresh, and a persistent scoreboard.
+              </p>
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-action project-action-live"
+                href="https://mohamedalnatsh.github.io/Mafia_Game/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-eye"></i
+                ><span data-i18n="action_preview">Preview</span>
+              </a>
+              <a
+                class="project-action project-action-github"
+                href="https://github.com/mohamedalnatsh/Mafia_Game"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i
+                ><span data-i18n="action_github">GitHub</span>
+              </a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-media">
+              <img
+                class="project-img"
+                src="public/images/arabic-quiz.webp"
+                alt="Arabic Foundation Quiz"
+                loading="lazy"
+              />
+            </div>
+            <div class="project-content">
+              <h3 data-i18n="proj_quiz_title">Arabic Foundation Quiz</h3>
+              <p data-i18n="proj_quiz_desc">
+                An Arabic grammar (i'rab) quiz page for the eight lessons of the
+                foundation course: 103 questions, a practice section, shuffled
+                mixed questions, answers revealed on click, and a saved progress
+                counter.
+              </p>
+            </div>
+            <div class="project-actions">
+              <a
+                class="project-action project-action-live"
+                href="https://mohamedalnatsh.github.io/arabic-foundation-quiz/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-solid fa-eye"></i
+                ><span data-i18n="action_preview">Preview</span>
+              </a>
+              <a
+                class="project-action project-action-github"
+                href="https://github.com/mohamedalnatsh/arabic-foundation-quiz"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-github"></i
+                ><span data-i18n="action_github">GitHub</span>
+              </a>
+            </div>
+          </article>
           <article class="project-card">
             <div class="project-media">
               <img
@@ -562,11 +687,8 @@
     <footer class="footer">
       <nav class="foot-links">
         <a href="index.html" data-i18n="nav_home">Home</a>
-        <span>|</span>
         <a href="projects.html" data-i18n="nav_projects">Projects</a>
-        <span>|</span>
         <a href="contact.html" data-i18n="nav_contact">Contact</a>
-        <span>|</span>
         <a
           href="https://github.com/mohamedalnatsh"
           target="_blank"
@@ -596,7 +718,7 @@
         </a>
       </div>
       <div class="tag" data-i18n="footer_tag">
-        © <span class="current-year"></span> Mohammed AL-Natsha · Built with
+        © <span class="current-year"></span> Mohamed S. R. Abdalnabi (AL-Natsha) · Built with
         care
       </div>
     </footer>
